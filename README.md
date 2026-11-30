@@ -1,8 +1,25 @@
-### 你好，我是阿王（Wang | 阿王写工具） 👋
+### Hi, I'm Yang He (Wang Builds) 👋
 
-独立开发者，专注做 **纯原生、100% 本地离线、拒绝订阅绑架** 的创作者与效率工具，开源主阵地 👉 **[@wang-builds](https://github.com/wang-builds)**
+**Native macOS/iOS & AI Agent Systems Engineer** — building ultra-lightweight on-device software, isolated browser runtimes, and production MCP tools that solve concrete business bottlenecks.
 
-- 🚀 **当前主打开源代表作**：
-  - [**CutWord · 剪字**](https://github.com/wang-builds/cutword) — 安装包仅 **2.2 MB** 的 macOS 原生「删字剪口播视频」工作台与 CLI（纯 Swift 6 + Apple Neural Engine 离线引擎：0 Python、0 模型下载，自动切气口、删口癖、划除「不对重来」NG 废句，一键直出逐字高亮字幕 MP4 / 剪映免会员校准 `.srt` / 达芬奇 `FCPXML`）
-  - 一行命令安装：`brew install --cask wang-builds/tap/cutword`
-- 📬 **交流与合作**：欢迎在 [wang-builds/cutword](https://github.com/wang-builds/cutword/issues) 提 Issue，或联系 `a3152557994@gmail.com`。
+👉 **Main Open-Source Studio**: [**@wang-builds**](https://github.com/wang-builds)
+
+---
+
+### Selected Production Systems (精选闭环作品)
+
+1. **[CutWord · 剪字](https://github.com/wang-builds/cutword)** *(macOS Native · Swift 6 · MIT Open Source)*  
+   `2.2 MB` offline talking-head video rough-cut app & CLI (`brew install --cask wang-builds/tap/cutword`). Automatically removes pauses, filler words, and NG retakes on-device with zero cloud uploads, outputting SRT & FCPXML.
+
+2. **[ReplyRadar · 消息总管 v6.0](https://github.com/a3152557994-ship-it/tabpulse)** *(macOS + Android + MCP Server + Cloudflare Workers)*  
+   Multi-account cookie-isolated workspace (`AES-256-GCM` hardware-bound vault across 86+ platforms) paired with an offscreen 0-Token event-driven AI Agent MCP server.
+
+3. **Commercial iOS Apps on Apple App Store (174 Regions)**  
+   4 production iOS apps shipped end-to-end with StoreKit 2, Dynamic Island Live Activities, and on-device OCR/Vision — including [**WaitCam**](https://a3152557994-ship-it.github.io/waitcam/) & [**PureScan**](https://apps.apple.com/us/app/id6837347918).
+
+---
+
+### Contact & Collaboration
+
+- **Engineering Roles & Custom B2B Delivery**: Open for AI Application / Agent Workflow / Automation Engineering opportunities & focused custom builds.
+- 📬 **Email**: `a3152557994@gmail.com`
