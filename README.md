@@ -1,66 +1,33 @@
-<div align="center">
+# 贺洋 · Yang He
 
-# Hi 👋, I'm Yang He (贺洋) · `@wang-builds`
+我做面向一线用户的软件工具，也在寻找**软件实施、客户培训和技术服务**岗位。可演示如何从一张订单表定位异常，再教操作员自己复核。
 
-**AI Workflow Automation · ERP & Document Reconciliation · Native macOS/iOS & Web Tooling**  
-**AI 自动化工作流 · 业务系统与表格自动核账 · 轻量原生 macOS / iOS / Web 工具交付**
+[联系我聊岗位](mailto:a3152557994@gmail.com?subject=%E8%BD%AF%E4%BB%B6%E5%AE%9E%E6%96%BD%E4%B8%8E%E5%AE%A2%E6%88%B7%E5%9F%B9%E8%AE%AD&body=%E5%85%AC%E5%8F%B8%E4%B8%8E%E5%B2%97%E4%BD%8D%E9%93%BE%E6%8E%A5%EF%BC%9A%0A%E5%B7%A5%E4%BD%9C%E5%9F%8E%E5%B8%82%E3%80%81%E5%87%BA%E5%B7%AE%E5%AE%89%E6%8E%92%EF%BC%9A%0A%E4%B8%BB%E8%A6%81%E5%AE%A2%E6%88%B7%E5%92%8C%E4%B8%8A%E7%BA%BF%E5%9C%BA%E6%99%AF%EF%BC%9A) · [订单核对试做](mailto:a3152557994@gmail.com?subject=CrossFlow%20%E5%AF%B9%E8%B4%A6%E8%AF%95%E5%81%9A&body=%E8%AE%A2%E5%8D%95%E6%9D%A5%E8%87%AA%E5%93%AA%E4%BA%9B%E7%B3%BB%E7%BB%9F%EF%BC%9F%0A%E5%93%AA%E4%BA%9B%E5%BC%82%E5%B8%B8%E6%9C%80%E8%B4%B9%E6%97%B6%E9%97%B4%EF%BC%9F%0A%E5%B8%8C%E6%9C%9B%E5%A6%82%E4%BD%95%E5%A4%8D%E6%A0%B8%E7%BB%93%E6%9E%9C%EF%BC%9F%0A%E5%8F%AF%E9%80%89%E9%A2%84%E7%AE%97%E8%8C%83%E5%9B%B4%E5%92%8C%E6%9C%9F%E6%9C%9B%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AF%B7%E6%9A%82%E5%8B%BF%E5%8F%91%E9%80%81%E7%9C%9F%E5%AE%9E%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E3%80%82) · [剪字试做](mailto:a3152557994@gmail.com?subject=CutWord%20%E8%AF%95%E5%81%9A&body=%E7%9B%AE%E5%89%8D%E6%9C%80%E8%B4%B9%E6%97%B6%E9%97%B4%E7%9A%84%E6%AD%A5%E9%AA%A4%EF%BC%9A%0A%E6%AF%8F%E5%91%A8%E6%95%B0%E9%87%8F%E3%80%81%E6%97%B6%E9%95%BF%E5%92%8C%E8%AF%AD%E8%A8%80%EF%BC%9A%0A%E4%BD%BF%E7%94%A8%E7%9A%84%E5%89%AA%E8%BE%91%E8%BD%AF%E4%BB%B6%E5%8F%8A%E4%BA%A4%E4%BB%98%E6%A0%BC%E5%BC%8F%EF%BC%9A%0A%E9%AA%8C%E6%94%B6%E6%97%B6%E5%BF%85%E9%A1%BB%E4%BF%9D%E7%95%99%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0A%E5%8F%AF%E9%80%89%E9%A2%84%E7%AE%97%E8%8C%83%E5%9B%B4%EF%BC%9A)
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-在线工程作品集-10b981?style=for-the-badge)](https://wang-builds.github.io/portfolio/)
-[![Freelance](https://img.shields.io/badge/Custom_Build_%26_Remote-Available_(可接定制与远程)-0284c7?style=for-the-badge)](mailto:3152557994@qq.com)
-[![DocAudit](https://img.shields.io/badge/Serverdex_%231-DocAudit_Sandbox_(在线查错)-2563eb?style=for-the-badge)](https://wang-builds.github.io/docaudit-agent/)
-[![App Store](https://img.shields.io/badge/App_Store-4_Live_iOS_Apps_(Yang_He)-0f172a?style=for-the-badge&logo=apple)](https://apps.apple.com/app/id6837347918)
+## 软件实施演示 · 同一笔订单出现两次，要再发一件吗？
 
-</div>
+[打开 CrossFlow 演示](https://wang-builds.github.io/crossflow-agent/) → 选「致命」→ 点订单尾号 **009**。
 
----
+同一个订单号可能对应多件商品。先核对商品、订单行、拆包记录和运单，再决定是否重复。用这组模拟数据做复测，移除已确认重复的一行后，订单仍有 **15 笔**，异常从 **8 项降到 7 项**。
 
-## 🎯 What I Solve / 我能帮你解决什么实际问题
+[一页培训案例](https://github.com/a3152557994-ship-it/a3152557994-ship-it/blob/main/crossflow/training.pdf) · [复测用 CSV](https://github.com/a3152557994-ship-it/a3152557994-ship-it/blob/main/crossflow/recheck.csv) · [原始样本与 Python / SQL 实现](https://github.com/wang-builds/crossflow-agent)
 
-> **Working Demo Same Day · Zero-Bloat Delivery · Immediate Availability (`UTC+8`)**  
-> **当天可出可点击交互 Demo 先验方向 · 离职随时到岗（支持远程 / 驻场 / 项目定制）**
+**企业试做** · 从一个渠道的一种异常开始。先对齐字段与验收样本，再交付逐行差异、复核依据和操作员指南。用含两种商品、另有一条重复明细的订单，检查误报和漏算。首次联系请只描述流程，不附原始订单。
 
-- **📄 Contract, Bid & Excel Reconciliation（标书合同排雷与多表自动核账）**  
-  Stop losing money or bids over mismatched amounts, broken table totals, duplicate SKU orders, or margin inversions. Deterministic Python + SQL rules pre-screen 100% of arithmetic/structural errors before calling LLMs (`-70%` manual checking time, `-45%` token cost).  
-  *专治标书合同金额大小写不符、表格加总算错、多平台导出订单重复发货与毛利倒挂；Python + SQL 硬规则前置兜底 + Dify/n8n 工作流自动标红告警。*
-- **🔌 Production MCP Servers, Scrapers & APIs（企业级 MCP 智能体工具与数据管道）**  
-  Zero-retention `.docx` / ERP / App Store intelligence MCP servers, Cloudflare Workers edge APIs, and automated data pipelines.  
-  *承接公开商业数据采集、竞品价格监控、内部业务系统 API 串联与标准 MCP 工具封装。*
-- **🍎 Native macOS / iOS & Web Mini-Tools（轻量原生桌面/iOS 应用与免安装网页工具）**  
-  Pure Swift / SwiftUI native utilities (2.2 MB offline video editor, 4 live App Store apps across 174 regions) and WeChat/Alipay dual-merchant mini-programs.  
-  *承接口播批量快剪工具、交互式着陆页/网页沙盒、三端小程序（微信/支付宝双商户闭环）与苹果应用开发上架。*
+## 付费试做 · 让剪辑师少对一次字幕
 
-📬 **Direct Contact / 合作与求职直联**：  
-- **Fast Reply (国内快速响应)**: [3152557994@qq.com](mailto:3152557994@qq.com)  
-- **Global / Dev**: [a3152557994@gmail.com](mailto:a3152557994@gmail.com)  
-- **Studio Org & Portfolio**: [**@wang-builds**](https://github.com/wang-builds) · [**wang-builds.github.io/portfolio**](https://wang-builds.github.io/portfolio/)
+[CutWord 剪字](https://github.com/wang-builds/cutword) 在 Mac 上做口播粗剪，按新时间轴输出字幕。一次内置合成样例从 **22.5 秒剪到 13.2 秒**，导出了 6 条字幕。真人素材需要另测。
 
----
+适合有固定剪辑流程的团队。先说清每周处理量、必须保留的语句和下一步使用的软件，再商定一条样片的费用与验收标准。首封来信无需附客户素材。
 
-## 🚀 Flagship Open-Source & Live Sandboxes / 点开即测的代表作品
+**English** · Open to software implementation and customer training roles. For order reconciliation, [describe a mismatch](mailto:a3152557994@gmail.com?subject=CrossFlow%20%E5%AF%B9%E8%B4%A6%E8%AF%95%E5%81%9A&body=%E8%AE%A2%E5%8D%95%E6%9D%A5%E8%87%AA%E5%93%AA%E4%BA%9B%E7%B3%BB%E7%BB%9F%EF%BC%9F%0A%E5%93%AA%E4%BA%9B%E5%BC%82%E5%B8%B8%E6%9C%80%E8%B4%B9%E6%97%B6%E9%97%B4%EF%BC%9F%0A%E5%B8%8C%E6%9C%9B%E5%A6%82%E4%BD%95%E5%A4%8D%E6%A0%B8%E7%BB%93%E6%9E%9C%EF%BC%9F%0A%E5%8F%AF%E9%80%89%E9%A2%84%E7%AE%97%E8%8C%83%E5%9B%B4%E5%92%8C%E6%9C%9F%E6%9C%9B%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AF%B7%E6%9A%82%E5%8B%BF%E5%8F%91%E9%80%81%E7%9C%9F%E5%AE%9E%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E3%80%82). For a paid editing pilot, tell me which step takes the most time and which editor needs to open the result. [CutWord in English](https://github.com/wang-builds/cutword/blob/main/README.en.md) · [Discuss a paid pilot](mailto:a3152557994@gmail.com?subject=CutWord%20pilot&body=Current%20bottleneck%0AWeekly%20volume%2C%20duration%20and%20language%0AEditing%20tool%20and%20output%20format%0AWhat%20must%20be%20kept%0AOptional%20budget%20range)
 
-### 1. [DocAudit-Agent](https://github.com/wang-builds/docaudit-agent) — Deterministic `.docx` Contract Auditor & MCP Server
-- **👉 [Try Zero-Upload Browser Sandbox (免安装拖入 Word 秒查错)](https://wang-builds.github.io/docaudit-agent/)** · Ranked **#1 / 2,442** in [Serverdex Legal & Gov](https://serverdex.io/server/io-github-a3152557994-ship-it-bid-docx-checker) · **86/100** Security A on `mcptry`
-- **EN**: Parses raw OOXML paragraphs, cross-page tables, headers, and comments to catch 6 classes of hard financial/date errors (`1.84 ms` P95, `39/39 pytest`, `100%` recall on 48-doc suite) before sending pruned slices to LLMs (`-45%` tokens).
-- **中文**：先拆解 Word 底层 XML 100% 拦下大小写金额不符、表格加总算错、旧项目编号串档与日期倒挂，再交大模型复核风险条款，省约 45% Token 成本。
+## 其他作品与联系
 
-### 2. [CrossFlow-Agent](https://github.com/wang-builds/crossflow-agent) — Cross-Border ERP SQL Reconciler & Alert Workflow
-- **👉 [Open Interactive Reconciliation Dashboard (在线核账看板)](https://wang-builds.github.io/crossflow-agent/)**
-- **EN**: Standard SQL reconciliation engine + Dify/n8n alert flows catching duplicate orders, unmapped SKUs, negative promo margins, dimensional-weight freight leaks, refund-still-shipped, and oversells (`12/12 pytest`).
-- **中文**：针对多仓订单表、SKU 成本表与物流账单，秒级揪出重复导单、毛利倒挂、抛重运费虚高、退款仍出库等 6 类漏钱异常，配 Dify/n8n 飞书告警流。
+[浏览作品集](https://wang-builds.github.io/portfolio/)
 
-### 3. [CutWord · 剪字](https://github.com/wang-builds/cutword) — 2.2 MB Native macOS Offline Talk-Video Editor & CLI
-- **Install**: `brew install --cask --no-quarantine wang-builds/tap/cutword` · **[Download Latest DMG (60+ Downloads)](https://github.com/wang-builds/cutword/releases/latest)**
-- **EN**: Pure Swift 6 (`AVFoundation` + on-device speech recognition) — removes dead air, filler words (`um/uh`), and NG retakes 100% offline, exporting subtitled MP4, `.srt`, and `FCPXML`.
-- **中文**：仅 **2.2 MB** 的 macOS 原生离线口播剪辑软件与 CLI，断网自动切掉静音气口、口癖与重录废句，「像删文字一样剪视频」。
+- [DocAudit 文档核查演示](https://wang-builds.github.io/docaudit-agent/) · [源码](https://github.com/wang-builds/docaudit-agent)
+- **网页工具与 API**
+  [**Store Radar MCP**](https://a3152557994-ship-it.github.io/store-radar-mcp/) ([Repo](https://github.com/a3152557994-ship-it/store-radar-mcp)) · [**GEO Doctor (AI Search Visibility)**](https://a3152557994-ship-it.github.io/geo-doctor/) ([Repo](https://github.com/a3152557994-ship-it/geo-doctor)) · [**PredTax & RuleGuard**](https://a3152557994-ship-it.github.io/predguard-radar/) · [**Edge Table Cleaner**](https://a3152557994-ship-it.github.io/edge-table-cleaner/) · [**Apify Store (`radarlabs_dev`)**](https://apify.com/radarlabs_dev)
 
-### 4. Live Multi-Platform Ecosystem / 在架苹果应用与在线工具矩阵
-- **Apple App Store (4 Live Apps · 174 Regions · Developer: `Yang He`)**:  
-  [**PureScan · 配料照妖镜**](https://apps.apple.com/app/id6837347918) · [**CleanShield · 净盾**](https://apps.apple.com/app/id6836843272) · [**WaitCam · 等片相机**](https://apps.apple.com/app/id6837624010) · [**CupSnap · 贴一杯**](https://apps.apple.com/app/id6837625024)
-- **Live Developer & Business Web Tools (零登录在线工具与商业 API)**:  
-  [**Store Radar MCP**](https://a3152557994-ship-it.github.io/store-radar-mcp/) ([Repo](https://github.com/a3152557994-ship-it/store-radar-mcp)) · [**GEO Doctor (AI Search Visibility)**](https://a3152557994-ship-it.github.io/geo-doctor/) ([Repo](https://github.com/a3152557994-ship-it/geo-doctor)) · [**PredTax & RuleGuard**](https://a3152557994-ship-it.github.io/predguard-radar/) · [**Edge Table Cleaner**](https://a3152557994-ship-it.github.io/edge-table-cleaner/) · [**Apify Store (`radarlabs_dev` · 4 Live Actors)**](https://apify.com/radarlabs_dev)
-
----
-
-<div align="center">
-  <sub>Built & Maintained by <b>Yang He (贺洋)</b> · Verified across GitHub <a href="https://github.com/wang-builds">@wang-builds</a> & Apple App Store (Yang He)</sub>
-</div>
+[GitHub 组织](https://github.com/wang-builds) · [a3152557994@gmail.com](mailto:a3152557994@gmail.com) · [3152557994@qq.com](mailto:3152557994@qq.com)
