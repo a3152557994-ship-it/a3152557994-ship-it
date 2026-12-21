@@ -1,6 +1,10 @@
 # 贺洋 · Yang He
 
-我在找**软件实施、客户培训和技术支持**岗位。我把仓库对账做成了一个能自己试的例子。应发和实发都是 8 件，哪两单发错了？
+我在找**软件实施、客户培训和技术支持**岗位。做过 IT 运维、软件部署和用户答疑。下面三组个人模拟作品可以在手机上操作，最后能下载交接记录。
+
+- [**上线验收**](https://wang-builds.github.io/portfolio/work/#launch) · 从盘点单查出少算的 4 盒，再试一次重复退货。
+- [**售后排障**](https://wang-builds.github.io/portfolio/work/#support) · 订单已退款，两个包裹该怎么分别处理？
+- [**现场交班**](https://wang-builds.github.io/portfolio/work/#shift) · 处理活动券投诉，复查未通过就安排下一班回访。
 
 [**打开两张表，找出差异**](https://wang-builds.github.io/crossflow-agent/check.html) · [看我修过的安装说明](https://github.com/dataease/dataease/pull/20385) · [浏览作品集](https://wang-builds.github.io/portfolio/)
 
@@ -38,7 +42,7 @@
 
 ## 口播剪辑 · 同一句话说三遍，应该剪掉两遍吗？
 
-[剪字 CutWord](https://github.com/wang-builds/cutword) 在 Mac 上按文字剪口播，导出粗剪视频和同步字幕。在一段演讲里，三遍重复都在强调原意，应该全部保留。[查看四处容易误剪的位置](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)。这四处误判已在主分支源码中修正，1.1.0 安装包不含此改动。
+[剪字 CutWord](https://github.com/wang-builds/cutword) 在 Mac 上按文字剪口播，导出粗剪视频和同步字幕。在一段演讲里，三遍重复都在强调原意，应该全部保留。[查看四处容易误剪的位置](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)。这四处误判已在[剪字 1.1.1 预览版](https://github.com/wang-builds/cutword/releases/tag/v1.1.1-rc.1)中修正。正式版 1.1.0 不含此改动。
 
 **付费试做** · 从一条获授权的口播开始。先商定费用和验收标准，再交付粗剪视频、字幕与复核清单。把结果导入团队使用的剪辑软件，逐句核对必留内容和时间码。
 
