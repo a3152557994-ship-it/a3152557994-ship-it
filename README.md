@@ -13,7 +13,7 @@
 ## 如果你有件费时间的事
 
 - **每周核对发货表**　[试试两张样表](https://wang-builds.github.io/crossflow-agent/check.html)。需要按你们店的规则核对，我可以先做一种错单，交一张能查回原表行号的差异表和一页操作说明。
-- **经常剪口播**　我在维护 Mac 剪辑工具[剪字](https://github.com/wang-builds/cutword)。试剪演讲时，我发现软件把故意重复的句子也当成了重录。[这里有四处误剪的前后对照](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)。也接单条口播粗剪和字幕校对。
+- **经常剪口播**　我做了[剪字网页版](https://wang-builds.github.io/cutword/#zh)。试试删掉“不对，重来”，同时保住英文字幕里那句正确的开船时间。示例不用上传视频。也可以看看 [Mac 版的四处误剪和修正](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)。需要口播粗剪或双语字幕校时，可以找我。
 
 **[a3152557994@gmail.com](mailto:a3152557994@gmail.com)** · [更多作品](https://wang-builds.github.io/portfolio/) · [工具仓库](https://github.com/wang-builds)
 
