@@ -6,7 +6,9 @@
 
 ## 如果你在招人
 
-我做了三个能动手试的模拟案例。建议先看[门店换收银系统](https://wang-builds.github.io/portfolio/work/#launch)。把燕麦奶的散件数从 3 改成 7，总数就对了。可每箱仍少算两盒，下次进货还会错。
+教完收银系统，我想知道店员关掉提示后能不能自己做一遍。我做了[点练](https://wang-builds.github.io/clickdrill/#zh)。试着给拿铁换燕麦奶，故意点错一次，做完就能看到该重练哪一步。这个例子用的是虚构订单。
+
+还有三个能动手试的模拟案例。比如[门店换收银系统](https://wang-builds.github.io/portfolio/work/#launch)。把燕麦奶的散件数从 3 改成 7，总数就对了。可每箱仍少算两盒，下次进货还会错。
 
 也可以看看我怎么处理[一单拆成两个包裹的退款](https://wang-builds.github.io/portfolio/work/#support)，或是怎么把[还没解决的客诉交给晚班](https://wang-builds.github.io/portfolio/work/#shift)。
 
