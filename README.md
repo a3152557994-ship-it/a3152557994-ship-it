@@ -17,7 +17,7 @@
 还有两道模拟题，给做实施、带新人和接售后电话的朋友。
 
 - [两边都是 27 盒，能签字了吗？](https://wang-builds.github.io/portfolio/notes/stock/)　[试一次收银系统上线](https://wang-builds.github.io/portfolio/work/#launch)
-- [钱已经退了，货都拦住了吗？](https://wang-builds.github.io/portfolio/notes/refund/)　[接四通电话](https://wang-builds.github.io/clickdrill/support-zh.html) · [查第一张工单](https://wang-builds.github.io/portfolio/work/#support/T-83)
+- [钱已经退了，货都拦住了吗？](https://wang-builds.github.io/portfolio/notes/refund/)　[看 52 秒带教](https://wang-builds.github.io/portfolio/notes/refund/#watch) · [接四通电话](https://wang-builds.github.io/clickdrill/support-zh.html) · [查第一张工单](https://wang-builds.github.io/portfolio/work/#support/T-83)
 
 我也给 DataEase 修过安装指南。三个链接都能打开，却都把人带回首页。[改动已合并](https://github.com/dataease/dataease/pull/20385)。
 
@@ -31,4 +31,4 @@
 
 [找我聊合作](https://wang-builds.github.io/portfolio/#services) · [拿讲师练习包](https://wang-builds.github.io/clickdrill/support-zh.html#coach) · [试剪一段口播](https://wang-builds.github.io/cutword/#zh) · [校对双语字幕](https://wang-builds.github.io/cutword/sync.html#zh) · [订阅挑错本](https://wang-builds.github.io/portfolio/notes/feed.xml)
 
-I’m Yang He. I build tools for editors and trainers. [Try a support call](https://wang-builds.github.io/clickdrill/support-en.html) or [get in touch](mailto:a3152557994@gmail.com) about a project or a software support role.
+I’m Yang He. I build tools for editors and trainers. [Watch a support lesson](https://wang-builds.github.io/portfolio/notes/refund/#watch), [try the next ticket](https://wang-builds.github.io/clickdrill/support-en.html#retry-2) or [get in touch](mailto:a3152557994@gmail.com) about a project or a software support role.
