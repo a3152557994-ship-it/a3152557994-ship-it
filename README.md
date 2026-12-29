@@ -1,27 +1,32 @@
 # 你好，我是贺洋
 
-我做过 IT 运维、软件部署和用户培训。现在想找一份能跟用户直接打交道的工作，主要看软件实施、客户培训和技术支持。
+<a href="https://wang-builds.github.io/portfolio/notes/"><img align="right" width="96" src="https://wang-builds.github.io/portfolio/notes/otter.webp" alt="翻开贺洋的挑错本" /></a>
 
-[看岗位实操](https://wang-builds.github.io/portfolio/#hire) · 岗位与合作　[a3152557994@gmail.com](mailto:a3152557994@gmail.com)
+我做过 IT 运维、软件部署和用户培训。现在做[剪字](https://github.com/wang-builds/cutword)，帮人按字幕剪口播，也做[点练](https://github.com/wang-builds/clickdrill)，让新人对着截图练操作。
 
-## “退款收到了，那两件都拦住了吧？”
+我有个习惯，拿一句话、一张单子去试软件。越是看着没问题的地方，越想多试一下。
 
-如果只看订单页，很容易一口答应。可仓库只确认停了一件，另一件已经交给快递员了。
+[岗位实操](https://wang-builds.github.io/portfolio/#work) · [一起做产品](https://wang-builds.github.io/portfolio/#together) · [a3152557994@gmail.com](mailto:a3152557994@gmail.com)
 
-我用这张虚构订单做了两份练习。你可以先[接四通模拟来电](https://wang-builds.github.io/clickdrill/support-zh.html)，再[打开第一通电话对应的工单](https://wang-builds.github.io/portfolio/work/#support/T-83)，分别查仓库和物流。带新人时，我会再给一张新单，看他能不能根据新回执改口。
+## [贺洋的挑错本](https://wang-builds.github.io/portfolio/notes/)
 
-另外两个可以动手试的案例是[门店换收银系统](https://wang-builds.github.io/portfolio/work/#launch)和[把未解决的客诉交给晚班](https://wang-builds.github.io/portfolio/work/#shift)。
+> 售价三十元。别把这段掐掉。售价四十元。
 
-我还给 DataEase 改过安装文档。原来三个链接都能打开，却都把人带回了文档首页。我换了链接，逐个确认能看到对应的操作步骤。[这次修改已经合并](https://github.com/dataease/dataease/pull/20385)。
+这是我给剪字出的题，录音是合成的。结果程序把“别把这段掐掉”当成重录口令，连前面的 30 元也剪没了。[看两次导出的字幕](https://wang-builds.github.io/portfolio/notes/cut/)，或者[来出一句更难剪的台词](https://github.com/wang-builds/cutword/discussions/1)。
 
-## 有件费时间的事，想找人一起做？
+还有两道模拟题，给做实施、带新人和接售后电话的朋友。
 
-- **带新人上手**　我做的[点练](https://wang-builds.github.io/clickdrill/#zh)可以把截图做成离线练习。[拿四张工单的讲师包](https://wang-builds.github.io/clickdrill/support-zh.html#coach)试着带一轮，也可以[找我做一段你们自己的流程](https://wang-builds.github.io/clickdrill/support-zh.html#workWith)。
-- **每周核对发货表**　[试试两张样表](https://wang-builds.github.io/crossflow-agent/check.html)。可以先做一种错单，交一张能查回原表行号的差异表和一页操作说明。
-- **剪口播、对字幕**　[按字幕删掉口误](https://wang-builds.github.io/cutword/#zh)。已有成片和保留片段清单，就[把两轨原字幕对回去](https://wang-builds.github.io/cutword/sync.html#zh)。我也写过 [Mac 版为什么会误剪演讲里的重复句](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)。
+- [两边都是 27 盒，能签字了吗？](https://wang-builds.github.io/portfolio/notes/stock/)　[试一次收银系统上线](https://wang-builds.github.io/portfolio/work/#launch)
+- [钱已经退了，货都拦住了吗？](https://wang-builds.github.io/portfolio/notes/refund/)　[接四通电话](https://wang-builds.github.io/clickdrill/support-zh.html) · [查第一张工单](https://wang-builds.github.io/portfolio/work/#support/T-83)
 
-发个岗位链接，或说说哪一步最费时间就行。第一封邮件不用附真实订单、截图或视频。项目开工前先谈好交付内容、费用和时间。
+我也给 DataEase 修过安装指南。三个链接都能打开，却都把人带回首页。[改动已合并](https://github.com/dataease/dataease/pull/20385)。
 
-I’m Yang He. I’m open to software support and training roles. [Try a support call](https://wang-builds.github.io/clickdrill/support-en.html) or [tell me about a project](mailto:a3152557994@gmail.com).
+## 认识一下？
 
-[更多作品](https://wang-builds.github.io/portfolio/) · [工具仓库](https://github.com/wang-builds)
+想认识在录课、做门店系统或带新人培训的朋友。如果有一步你教了好几遍，大家还是容易做错，可以发个虚构例子给我，聊聊能不能做成一个小工具。
+
+我也在看软件实施、客户培训和技术支持的岗位。可以直接发岗位链接。项目合作先说清交付、费用和时间，不用发客户资料或原片。
+
+[找我聊合作](https://wang-builds.github.io/portfolio/#services) · [拿讲师练习包](https://wang-builds.github.io/clickdrill/support-zh.html#coach) · [试剪一段口播](https://wang-builds.github.io/cutword/#zh) · [校对双语字幕](https://wang-builds.github.io/cutword/sync.html#zh) · [订阅挑错本](https://wang-builds.github.io/portfolio/notes/feed.xml)
+
+I’m Yang He. I build tools for editors and trainers. [Try a support call](https://wang-builds.github.io/clickdrill/support-en.html) or [get in touch](mailto:a3152557994@gmail.com) about a project or a software support role.
