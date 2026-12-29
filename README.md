@@ -21,7 +21,7 @@
 
 我也给 DataEase 修过安装指南。三个链接都能打开，却都把人带回首页。[改动已合并](https://github.com/dataease/dataease/pull/20385)。
 
-后来我在社区看到一个挺有意思的报错。同一页、同一个日期框，换个位置点，日历就不出来了。[点四下，看看你会不会漏掉这个问题](https://wang-builds.github.io/portfolio/notes/focus/)。
+后来又看到一张报错截图。同一个日期框，我点左边没反应，点中间的“至”就能打开。要是只试了第二下，我也会说“我这边没问题”。[看我点三次，15 秒](https://wang-builds.github.io/portfolio/notes/focus/#watch) · [换你来试](https://wang-builds.github.io/portfolio/notes/focus/)
 
 ## 认识一下？
 
