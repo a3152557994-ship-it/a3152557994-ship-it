@@ -6,7 +6,7 @@
 
 我有个习惯，拿一句话、一张单子去试软件。越是看着没问题的地方，越想多试一下。
 
-[岗位实操](https://wang-builds.github.io/portfolio/#work) · [一起做产品](https://wang-builds.github.io/portfolio/#together) · [a3152557994@gmail.com](mailto:a3152557994@gmail.com)
+[存我的名片](https://wang-builds.github.io/portfolio/card/) · [岗位实操](https://wang-builds.github.io/portfolio/#work) · [一起做产品](https://wang-builds.github.io/portfolio/#together) · [a3152557994@gmail.com](mailto:a3152557994@gmail.com)
 
 ## [贺洋的挑错本](https://wang-builds.github.io/portfolio/notes/)
 
